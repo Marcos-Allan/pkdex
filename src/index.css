@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-my-black: #0d0d0d;
+  --color-my-white: #fefefe;
+  --color-primary: #f95738;
+}
+
+@layer utilities {
+
+  @keyframes pokeball {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+
+  .animate-pokeball {
+    animation: pokeball 1400ms steps(8) infinite;
+  }
+}
+
+* {
+  font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
